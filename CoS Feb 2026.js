@@ -2951,7 +2951,7 @@ log(spell)
         let spell = DeepCopy(SpellInfo[spellName]);
         spell.spell = true;
         let originalLevel = spell.level;
-        spell.level = level;
+        //spell.level = level;
 
         if (level === -1) {
             //items, scrolls
@@ -3530,7 +3530,7 @@ if (spell.name === "Bless") {return}
 
 
     const MiscSpell = (spell) => {
-
+log(spell)
         let list = ["Conjure Animals"]; //dont need targets
         let someoneFailed = (list.includes(spell.name)) ? true:false;
 
@@ -4265,7 +4265,18 @@ log(spell.tempSize)
                     cID: "-OnODvHlHPif6fGHAY3z",
                     size: 140,     
                     hp: 42,
+                },
+                "Giant Eagle": {
+                    cID: "-P90-l3E7Ux93ldDR5OL",
+                    size: 140,     
+                    hp: 26,
                 }
+
+
+
+
+
+
             },
         "Volenta": 
             {
