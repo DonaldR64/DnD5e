@@ -70,6 +70,19 @@
             type: "Melee",
             sound: "Beast",
         },
+        "Beak": {
+            base1: "1d6,piercing",
+            type: "Melee",
+            sound: "Beast",
+        },
+        "Talons": {
+            base1: "2d6,slashing",
+            type: "Melee",
+            sound: "Beast",
+        },
+
+
+
         "Hand Crossbow": {
             base1: "1d6,piercing",
             type: "Ranged",
