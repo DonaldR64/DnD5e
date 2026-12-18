@@ -1,5 +1,5 @@
 const DnD = (() => {
-    const version = '2026.10.31';
+    const version = '2026.12.18';
     if (!state.DnD) {state.DnD = {}};
 
     //various constants used in game
