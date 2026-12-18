@@ -4304,9 +4304,9 @@ log(spell.tempSize)
             {
                 type: "Transform",
                 "Two": {
-                    cID: "-Oi-B4PGHb5d18vArbb-",
+                    cID: "-P99OXk2vGddF8wg8dXW",
                     size: 70,
-                    hp: 180,
+                    hp: 225,
                     change: true,
                 },
 
