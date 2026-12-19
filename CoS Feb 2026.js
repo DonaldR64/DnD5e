@@ -1696,9 +1696,8 @@ log(markers)
         let bonus = model.initBonus + (model.initBonus/10);
         //later add in advantage/disadvantage for initiative here
 
+        let advantage = msg.content.split(";")[1] || 0;
 
-
-        let advantage = 0;
         let roll = D20(advantage);
         let total = OutputRoll(roll,bonus);
 
@@ -1883,7 +1882,7 @@ log(markers)
 
         let attacker = ModelArray[attID];
         let defender = ModelArray[defID];
-
+log(attacker)
         let errorMsg = [];
 
         if (!attacker) {
@@ -1926,8 +1925,8 @@ log(weapon)
 
         let squares = attacker.Distance(defender);
         let distance = squares * pageInfo.scaleNum;
-
-        if (squares === 1) {
+log(squares)
+        if (squares < 2) {
             inReach = true;
         }
         if (weapon.properties.includes("Reach")) {
@@ -2741,7 +2740,7 @@ log(spell)
         if (spell.duration && spell.name !== "Breathe") {
             emotes.push("The Spell lasts " + spell.duration + " rounds. ");
         }
-        if (spell.concentration === true && casterName !== "Strahd" && casterName !== "Vilnius") {
+        if (spell.concentration === true && casterName.includes("Strahd") === false && casterName !== "Vilnius" && casterName.includes("Baba") ===false) {
             emotes.push("The Spell requires Concentration");
         }
         let final = EmoteSub(emotes,casterName,level,targetName);
@@ -3135,7 +3134,7 @@ log(level)
         }
 
         if (caster) {
-            if (spell.concentration === true && caster.name !== "Strahd" && caster.name !== "Vilnius") {
+            if (spell.concentration === true && caster.name.includes("Strahd") && caster.name !== "Vilnius" && caster.name.includes("Baba")) {
                 state.DnD.conSpell[caster.id] = "";
                 outputCard.body.push("[" + spell.name + " Ends]");
             } else {
