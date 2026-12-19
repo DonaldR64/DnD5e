@@ -1,5 +1,14 @@
 
     const WeaponInfo = {
+        Sunsword: {
+            base1: '1d8,slashing',
+            properties: "Versatile",
+            type: "Melee",
+            sound: "Sword",
+        },
+
+
+
         Longsword: {
             base1: '1d8,slashing',
             properties: "Versatile",
