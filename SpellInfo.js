@@ -1492,6 +1492,7 @@
             saveEffect: "",
             emote: 'Lightning springs to deliver a shock',
             sound: "Taser",
+            type: "Melee",
             macro: '!Spell;Shocking G;0;%Selected%;%Target%',
         },
 
@@ -1712,6 +1713,7 @@
             sound: "Taser",
             note: "The caster regains hp equal to 1/2 the damage",
             macro: '!Spell;Vampiric Touch;3;%Selected%;%Target%',
+            type: "Melee",
         },
 
 
