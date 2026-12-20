@@ -1073,6 +1073,20 @@
         },
 
 
+        "Inflict Wounds": {
+            name: "Inflict Wounds",
+            level: 1,
+            range: 5,
+            autoHit: "No",
+            macro: "!Spell;Inflict Wounds;%Level%;%Selected%;%Target%",
+            sound: "Woosh",
+            emote: "",
+            spellType: "DirectAttack",
+            base: '3d10',
+            sLevel: [0,"3d10","4d10","5d10","6d10","7d10","8d10"],
+            damageType: "necrotic",
+            type: "Melee",
+        },
 
 
 

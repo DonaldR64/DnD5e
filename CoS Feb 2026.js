@@ -2345,6 +2345,8 @@ log(weapon)
         let advText = []; 
         let disadvantage = false;
         let disText = [];
+log("DamageInfo")
+log(damageInfo)
 
         if (damageInfo.type.includes("Melee") === false && attacker.special.includes("Close Quarters Fighter") === false) {
             //check if any adjacent enemies that arent incapacitated, as they will impose disadvantage
@@ -2418,7 +2420,7 @@ log(weapon)
 
 
         //ranged weapons over 'normal' range; note that thrown has changed to ranged in attack routine
-        if (inReach === false && damageInfo.type === "Ranged" && distance > damageInfo.range[0]) {
+        if (inReach === false && damageInfo.type.includes("Ranged") && distance > damageInfo.range[0]) {
             disText.push("Long Range");
             disadvantage = true;
         }
@@ -3068,7 +3070,12 @@ log(level)
             spell.damage.push(spell.base2 + "," + spell.damageType2);
         }
 
-        spell.type = "Spell";
+        if (spell.type) {
+            spell.type += ", Spell";
+        } else {
+            spell.type = "Spell";
+        }
+
 
 
         if (spell.spellType === "DirectAttack") {
